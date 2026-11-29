@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { sessionsHandler } from '../controllers/sessions';
+import { sessionsHandler } from '../controllers/sessions.js';
 
-const router = Router();
+const sessionRouter = Router();
 
-router.get("/", sessionsHandler);
+sessionRouter.get("/", sessionsHandler);
 
-export default router;
+export default sessionRouter;
